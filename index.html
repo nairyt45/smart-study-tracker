@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Tracker</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h1>📚 Smart Study Tracker</h1>
+    </nav>
+
+    <div class="container">
+
+        <h2>Dashboard</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Total Hours</h3>
+                <p id="totalHours">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Today's Hours</h3>
+                <p id="todayHours">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Current Streak</h3>
+                <p id="streakCount">🔥 0</p>
+            </div>
+
+            <div class="card">
+                <h3>Subjects</h3>
+                <p id="subjectsCount">0</p>
+            </div>
+
+        </div>
+
+        <section class="goal-section">
+
+    <h2>🎯 Daily Goal Tracker</h2>
+
+    <p>
+        Goal:
+        <span id="goalTarget">6</span> Hours
+    </p>
+
+    <div class="progress-container">
+
+        <div
+            class="progress-bar"
+            id="progressBar">
+        </div>
+
+    </div>
+
+    <p id="goalText">
+        0 / 6 Hours
+    </p>
+
+</section>
+<section class="chart-section">
+
+    <h2>📊 Study Analytics</h2>
+
+    <div class="chart-container">
+        <canvas id="studyChart"></canvas>
+    </div>
+
+</section>
+
+    </div>
+    <section class="study-form">
+
+    <h2>Add Study Session</h2>
+
+    <form id="studyForm">
+
+        <input type="text" id="subject" placeholder="Enter Subject" required>
+
+        <input type="number" id="hours" placeholder="Hours Studied" required>
+
+        <input type="date" id="date" required>
+
+        <button type="submit">Add Session</button>
+
+    </form>
+
+    <h2 style="margin-top:40px;">Study Records</h2>
+
+    <table id="studyTable">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Subject</th>
+                <th>Hours</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+        </tbody>
+
+    </table>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/app.js"></script>
+<script src="js/storage.js"></script>
+</body>
+</html>
